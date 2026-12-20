@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+work/
+output/
+*.npy
+*.npz
+*.bin
+*.so
+*.csv.gz
+submission*.csv
+submission*.txt
+!/submission-top10.txt
